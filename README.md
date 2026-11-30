@@ -1,80 +1,70 @@
-Flat Design Character Maker
-===================
+# 🎨 Flat Design Character Maker
 
-Just a simple flat design vector based character designer.
+A free, open-source, vector-based character maker that lets you design unique full-body flat design characters directly in your browser.
 
-![](https://raw.githubusercontent.com/michaelsboost/Flat-Design-Character-Maker/gh-pages/screenshot.png)
+Flat Design Character Maker has been re-engineered with modern web technologies, preserving its original SVG artwork while introducing a responsive editing experience.
 
-Version
--------------
+[![Launch App](https://img.shields.io/badge/Launch-App-0d9488?style=for-the-badge)](https://michaelsboost.com/Flat-Design-Character-Maker/)
+[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
+[![GitHub](https://img.shields.io/badge/Source-Code-181717?style=for-the-badge&logo=github)](https://github.com/michaelsboost/Flat-Design-Character-Maker)
 
-0.0.2
+![Flat Design Character Maker](imgs/promo.png)
 
-License
--------------
+## ✨ Features
 
-MIT
+- 🎨 174 original SVG design options across 15 customization categories.
+- 👁️ Persistent, real-time character preview.
+- 🌈 Custom colors and built-in color palettes.
+- 🎚️ Scale and position adjustments.
+- 🎲 Random character generation.
+- ↩️ Undo and redo.
+- 💾 Automatic local saving.
+- 🤚 Left- and right-handed layouts.
+- 📱 Responsive mobile, tablet and desktop interface.
+- 📤 High-resolution PNG and scalable SVG exports.
+- 🔓 Completely free and open source.
 
-Availability
--------------
+## 🚀 Built With
 
-[Online](http://michaelsboost.github.io/Flat-Design-Character-Maker) and [Android](https://play.google.com/store/apps/details?id=com.webdgap.flatdesigncharactermaker)
+- [Tailwind CSS](https://tailwindcss.com/) — Modern responsive styling.
+- [Alpine.js](https://alpinejs.dev/) — Lightweight reactive functionality.
+- JavaScript — Application logic and image exporting.
+- SVG — Scalable vector artwork.
 
-[![Android](https://michaelsboost.github.io/Flat-Design-Character-Maker/imgs/google-play-badge.png)](https://play.google.com/store/apps/details?id=com.webdgap.flatdesigncharactermaker)
+No jQuery or heavy application frameworks.
 
-If you want this as a desktop application you can use
-[WebDGap](http://michaelsboost.github.io/WebDGap)  
+## 🛠️ Getting Started
 
-If you like the Flat Design Character Maker you may also like the [Cartoon Avatar Creator](http://michaelsboost.github.io/Cartoon-Avatar-Creator).  
+Clone the repository:
 
-[![Cartoon Avatar Creator](https://raw.githubusercontent.com/michaelsboost/Cartoon-Avatar-Creator/gh-pages/screenshot.png)](http://michaelsboost.github.io/Cartoon-Avatar-Creator)
+```bash
+git clone https://github.com/michaelsboost/Flat-Design-Character-Maker.git
+```
 
-Tech
--------------
+Open the standalone `index.html` in your browser, or build the project using its Termux build script if included in your checkout:
 
-Flat Design Character Maker uses a number of open source projects to work properly:
+```bash
+bash build-termux.sh
+```
 
-* [JQWidgets](http://www.jqwidgets.com/jquery-widgets-demo/demos/jqxsplitter/index.htm#demos/jqxsplitter/nested-splitters.htm) - Resizable columns
-* [JQuery Mini Colors](https://labs.abeautifulsite.net/jquery-minicolors/) - Color picker
-* [jQuery](http://jquery.com/) - Because the first two libraries abve require it
-* [saveSvgAsPng](https://github.com/exupero/saveSvgAsPng) - Saves our SVG as a PNG
-* [FileSaver.js](https://github.com/eligrey/FileSaver.js/) - Easy way to save files
-* [SweetAlert2](https://sweetalert2.github.io/) - Stylish alert dialog
-* [TinyColor](https://github.com/bgrins/TinyColor) - Converts color codes
-* [Moveit](https://github.com/Raminsiach/Moveit) - SVG Path Animator
+The build output is written to `dist/`. The standalone CDN-based version requires an internet connection to load its dependencies.
 
-Design
--------------
-* Currently all the characters were designed by [Michael Schwartz](http://michaelsboost.github.io/) using [Gravit Designer](https://designer.io/).
+## 🤝 Contributing
 
-To-Do
--------------
+Contributions, suggestions, bug reports and pull requests are always welcome. Feel free to fork the project, experiment and make it your own.
 
-- fix export to png on Android
-- add more content to categories and assets
+## 📜 License
 
-Development
--------------
+Released under the [MIT License](LICENSE).
 
-Want to contribute? Great!  
+## 💚 Support
 
-I posted a video on YouTube showing you exactly how you can add a feature design (like front-hair, facial hair, eyes, body-types, etc:) to the application.
+If you enjoy this project, consider starring the repository, sharing it with others or contributing to its development.
 
-You can watch that video here - https://www.youtube.com/watch?v=8zpcx4210IE
+[![Ko-fi](https://img.shields.io/badge/Support_on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/michaelsboost)
 
-I recommend designing the character in Gravit Designer because the code it outputs is cleaner and easier to manage than any other vector editor I've used. 
+---
 
-**NOTE**: You will not be able to change the fill color if fill is specified as a style attribute, but only as a fill html attribute.
+Designed and developed by [Michael Schwartz](https://michaelsboost.com/).
 
-*As of August 11, 2018 The Flat Design Character Maker is no longer an active project.
-All updates as of that date and on are solely contributor based implementations.*
-
-<hr>
-
-The Flat Design Character Maker is no longer an active project however you can submit a pull request or simply share the project :)
-
-Of course the app is free and open source, so you can always fork the project and have fun :)
-
-[![ko-fi](https://az743702.vo.msecnd.net/cdn/kofi2.png?v=0)](https://ko-fi.com/michaelsboost)
-
-If the Flat Design Character Maker was at all helpful for you. You can show your appreciation by [Donating via SquareCash](https://cash.me/$michaelsboost) and/or [PayPal](https://www.paypal.me/mikethedj4)
+**Free to create. Free to customize. Free to share.**
